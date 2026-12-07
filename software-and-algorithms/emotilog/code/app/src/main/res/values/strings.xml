@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">liu40-EmotiLog</string>
+    <string name="emotilog">EmotiLog</string>
+    <string name="happy">😊 Happy</string>
+    <string name="_2026_02_02_17_41_00">2026-02-02 17:41:00</string>
+    <string name="today_s_summary">Today\'s Summary</string>
+    <string name="total_today_0">Total today: 0</string>
+    <string name="_5">5</string>
+    <string name="total_logs_0">Total logs: 0</string>
+</resources>

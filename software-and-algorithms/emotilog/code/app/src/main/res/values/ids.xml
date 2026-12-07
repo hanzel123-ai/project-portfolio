@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnHappy" type="id" />
+    <item name="btnSad" type="id" />
+    <item name="btnGrateful" type="id" />
+    <item name="btnAngry" type="id" />
+    <item name="btnExcited" type="id" />
+    <item name="btnTired" type="id" />
+    <item name="tvTime" type="id" />
+    <item name="btnSummary" type="id" />
+    <item name="btnViewLogs" type="id" />
+    <item name="rvSummary" type="id" />
+</resources>

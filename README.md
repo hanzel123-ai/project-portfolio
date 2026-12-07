@@ -1,4 +1,4 @@
-# Yuhan Liu �� Project portfolio
+# Yuhan Liu · Project portfolio
 
 Applied AI, data analysis and software engineering projects. Each entry links to source code, experiment results or documented team contributions.
 
