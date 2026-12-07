@@ -1,6 +1,6 @@
 # CNN and ResNet image classification
 
-A CMPUT 466/566 course experiment on classifying images of children and adults. The notebook compares five CNN activations and three pretrained ResNet variants, and examines sampling for class imbalance.
+This coursework experiment compared five CNN activations and three pretrained ResNet variants on an image classification task.
 
 | Model | Recorded test accuracy |
 |---|---:|
@@ -8,4 +8,4 @@ A CMPUT 466/566 course experiment on classifying images of children and adults. 
 | ResNet50 | 64.7% |
 | ResNet152 | 62.2% |
 
-Run `classification.ipynb` with a PyTorch/Jupyter environment and the course's balanced and imbalanced train/test folders in `datasets/`. Results above come from the original notebook run. This copy uses relative paths and omits saved cell outputs and restricted course-drive links.
+The table reports the original notebook results. The course notebook and image dataset are excluded from this public repository. The companion [MNIST experiment](../mnist/) includes the NumPy implementation and training curves.
