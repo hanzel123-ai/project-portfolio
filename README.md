@@ -20,6 +20,12 @@ Applied AI, data science and software projects. Each project lives in its own re
 | [Coffee quality prediction](https://github.com/hanzel123-ai/coffee-quality-mlp) | Leakage-aware MLP regression against a mean baseline | scikit-learn |
 | [Google Play app ratings](https://github.com/hanzel123-ai/group22-google-play-analysis) | Data cleaning, exploration and rating models | Python, Pandas |
 
+## 3D modeling and CAD
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [Cube figurine: manual CAD vs AI modeling](https://github.com/hanzel123-ai/cube-figurine-cad-vs-ai) | Team project; my work: a watertight Blender model built from six-view photos, a Python Boolean-assembly script, and an LLM-generated parametric CAD script benchmarked against image-to-3D | Blender, Python (bpy, bmesh), MeshLab |
+
 ## Software and algorithms
 
 | Project | What it shows | Stack |
